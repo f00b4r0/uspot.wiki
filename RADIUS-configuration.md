@@ -37,3 +37,5 @@ ATTRIBUTE	ChilliSpot-UAM-Allowed			100	string ChilliSpot
 ATTRIBUTE	ChilliSpot-MAC-Allowed			101	string ChilliSpot
 ATTRIBUTE	ChilliSpot-Interval			102	integer ChilliSpot
 ```
+
+These files are provided in [files/etc/radcli](https://github.com/f00b4r0/uspot/tree/next/files/etc/radcli) but aren't packaged to avoid potential conflicts with custom RADIUS configurations.
