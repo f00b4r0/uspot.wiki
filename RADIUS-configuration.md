@@ -39,3 +39,10 @@ ATTRIBUTE	ChilliSpot-Interval			102	integer ChilliSpot
 ```
 
 These files are provided in [files/etc/radcli](https://github.com/f00b4r0/uspot/tree/next/files/etc/radcli) but aren't packaged to avoid potential conflicts with custom RADIUS configurations.
+
+A typical way to include them from `/etc/radcli/dictionary` is to append the following lines at the end of that file:
+
+```
+$INCLUDE /etc/radcli/dictionary.chillispot
+$INCLUDE /etc/radcli/dictionary.WISPr
+```
