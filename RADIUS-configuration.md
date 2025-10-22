@@ -1,8 +1,8 @@
 For proper RADIUS operation, a dictionary file must be provided to libradcli in `/etc/radcli/dictionary`. By default, no dictionary is provided by the OpenWrt libradcli package.
 
-Examples can be found in https://github.com/radcli/radcli/tree/master/etc
+A typical one can be found in https://github.com/radcli/radcli/tree/master/etc/dictionary
 
-To handle common ChilliSpot/WISPr attributes, the following extra dictionaries must be created (and included from `/etc/radcli/dictionary`):
+Furthermore, to handle common ChilliSpot/WISPr attributes, the following **extra** dictionaries must be created (and included from `/etc/radcli/dictionary`):
 
 `/etc/radcli/dictionary.WISPr`:
 ```
